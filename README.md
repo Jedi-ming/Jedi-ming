@@ -22,7 +22,9 @@ npm run demo
 
 ## 浏览器小工具 · Open and try
 
-打开链接就有示例。也可以下载离线包，解压后打开 `index.html`。Each tool runs locally in your browser.
+[看三个工具的 27 秒演示 · Watch the 27-second tour](https://jedi-ming.github.io/Jedi-ming/)
+
+打开工具就有示例。也可以下载离线包，解压后打开 `index.html`。Each tool runs locally in your browser.
 
 | 在线体验 · Live demo | 试一试 · Try this | 下载 · Offline |
 | --- | --- | --- |
