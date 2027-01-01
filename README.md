@@ -8,7 +8,7 @@ I build open-source tools for AI coding, customer support and day-to-day develop
 
 让 Agent 重构前，先给工作区存一个检查点。即使它改错了函数、删掉了还没加入 Git 的文件，你也能取回原来的版本。创建检查点时，分支和暂存区保持原样。
 
-[![VibeGit saves an uncommitted edit and a new file, then restores both after a simulated refactor.](https://raw.githubusercontent.com/Jedi-ming/vibegit/main/docs/rewind.gif)](https://github.com/Jedi-ming/vibegit#try-the-demo)
+[![VibeGit saves an uncommitted edit and a new file, then restores both after a simulated refactor.](https://raw.githubusercontent.com/Jedi-ming/vibegit/main/docs/rewind.gif)](https://jedi-ming.github.io/vibegit/)
 
 **Try a local checkpoint and rewind** in a temporary Git repository. Requires Node.js 24+ and Git 2.28+.
 
@@ -18,7 +18,7 @@ cd vibegit
 npm run demo
 ```
 
-[中文指南](https://github.com/Jedi-ming/vibegit#中文指南) · [Restore one file](https://github.com/Jedi-ming/vibegit#local-checkpoints) · [Self-host with Docker](https://github.com/Jedi-ming/vibegit#run-with-docker-compose) · [Connect MCP](https://github.com/Jedi-ming/vibegit#mcp-for-coding-agents)
+[看中文短片](https://jedi-ming.github.io/vibegit/rewind-zh.mp4) · [中文指南](https://github.com/Jedi-ming/vibegit#中文指南) · [Restore one file](https://github.com/Jedi-ming/vibegit#local-checkpoints) · [Self-host with Docker](https://github.com/Jedi-ming/vibegit#run-with-docker-compose) · [Connect MCP](https://github.com/Jedi-ming/vibegit#mcp-for-coding-agents)
 
 ## 浏览器小工具 · Open and try
 
@@ -36,7 +36,7 @@ npm run demo
 
 A self-hosted WeCom assistant built with Java and Spring Boot. Try the dashboard with sample conversations, or connect DeepSeek and read-only MySQL tools.
 
-[离线体验](https://github.com/Jedi-ming/wecom-bot#离线体验) · [Preview the conversation](https://github.com/Jedi-ming/wecom-bot/blob/main/docs/screenshots/failed-reply.png) · [English guide](https://github.com/Jedi-ming/wecom-bot#english)
+[在线体验三条模拟会话](https://jedi-ming.github.io/wecom-bot/) · [离线体验](https://github.com/Jedi-ming/wecom-bot#离线体验) · [Preview the conversation](https://github.com/Jedi-ming/wecom-bot/blob/main/docs/screenshots/failed-reply.png) · [English guide](https://github.com/Jedi-ming/wecom-bot#english)
 
 ---
 
