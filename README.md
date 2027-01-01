@@ -22,13 +22,13 @@ npm run demo
 
 ## 浏览器小工具 · Open and try
 
-这三个工具都在浏览器里处理输入。下载仓库后直接打开 `index.html` 也能离线使用。
+打开链接就有示例。也可以下载离线包，解压后打开 `index.html`。Each tool runs locally in your browser.
 
-| 在线体验 · Live demo | 用途 · What it does | 源码 |
+| 在线体验 · Live demo | 试一试 · Try this | 下载 · Offline |
 | --- | --- | --- |
-| [TermFlare](https://jedi-ming.github.io/termflare/) | 把终端文本做成 README 动图 · Animate a terminal transcript as SVG | [GitHub](https://github.com/Jedi-ming/termflare) |
-| [HarBeacon](https://jedi-ming.github.io/harbeacon/) | 从 HAR 找慢请求，导出不含网址的耗时报告 · Inspect a request waterfall locally | [GitHub](https://github.com/Jedi-ming/harbeacon) |
-| [CronHuddle](https://jedi-ming.github.io/cronhuddle/) | 检查定时任务重叠，找出空闲时段 · Plan cron jobs on a UTC timeline | [GitHub](https://github.com/Jedi-ming/cronhuddle) |
+| [TermFlare](https://jedi-ming.github.io/termflare/) | 把终端文字做成 README 动图或高清截图。Export a looping SVG or a 2× PNG. | [源码](https://github.com/Jedi-ming/termflare) · [ZIP](https://github.com/Jedi-ming/termflare/releases/download/v0.2.0/termflare-0.2.0.zip) |
+| [HarBeacon](https://jedi-ming.github.io/harbeacon/) | 定位最慢请求，复制不带网址的耗时报告。See where 766 of 910 ms went in the sample HAR. | [源码](https://github.com/Jedi-ming/harbeacon) · [ZIP](https://github.com/Jedi-ming/harbeacon/releases/download/v0.2.0/harbeacon-0.2.0.zip) |
+| [CronHuddle](https://jedi-ming.github.io/cronhuddle/) | 给定时任务错峰。Try **Find a shift** to cut sample overlap from 125 to 97 minutes. | [源码](https://github.com/Jedi-ming/cronhuddle) · [ZIP](https://github.com/Jedi-ming/cronhuddle/releases/download/v0.2.0/cronhuddle-0.2.0.zip) |
 
 ## [WeCom Bot](https://github.com/Jedi-ming/wecom-bot) · 机器人写了回复，客户收到了吗？
 
