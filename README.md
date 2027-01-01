@@ -1,40 +1,33 @@
-- 👋 你好, 我是作者 @Jedi-ming
-- 👀 乐于分享一切知识和自己所学习到的...
-- 📫 如有需要联系我的邮箱 whmgoing@qq.com...
+# 你好，我是 Jedi-ming
 
-<!---
-GOOD LUCKY
---->
+我做 AI 编程和企业微信客服工具。两个项目都可以用本地样例试跑，无需模型密钥。
 
----
+I build open-source tools for AI-assisted coding and customer support. Both projects have local demos you can try without an API key.
 
-<div align="center">
+## [VibeGit](https://github.com/Jedi-ming/vibegit) · AI 改坏了还没提交的代码，怎么找回？
 
-### 🚀 精选开源项目 · Featured Open Source
+让 Agent 重构前，先给工作区存一个检查点。即使它改错了函数、删掉了还没加入 Git 的文件，你也能取回原来的版本。创建检查点时，分支和暂存区保持原样。
 
-<a href="https://github.com/Jedi-ming/vibegit">
-  <img src="https://raw.githubusercontent.com/Jedi-ming/vibegit/main/docs/social-preview.png" width="860" alt="VibeGit — Git-native checkpoints, AI provenance and safe rewind">
-</a>
+[![VibeGit saves an uncommitted edit and a new file, then restores both after a simulated refactor.](https://raw.githubusercontent.com/Jedi-ming/vibegit/main/docs/rewind.gif)](https://github.com/Jedi-ming/vibegit#try-the-demo)
 
-#### [VibeGit — 为 AI 编程打造的 Git 原生代码托管与安全网](https://github.com/Jedi-ming/vibegit)
-
-[![Stars](https://img.shields.io/github/stars/Jedi-ming/vibegit?style=flat&logo=github)](https://github.com/Jedi-ming/vibegit)
-[![License](https://img.shields.io/github/license/Jedi-ming/vibegit)](https://github.com/Jedi-ming/vibegit/blob/main/LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-%3E%3D24-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Tests](https://img.shields.io/badge/tests-35%2F35_passing-10b981)](https://github.com/Jedi-ming/vibegit/blob/main/docs/testing.md)
-
-> **Git-native code hosting for Vibe Coding** · 会话回放 · 无损检查点 · CAS 安全回滚 · Git Notes AI 溯源 · 多 Agent worktree · 16 个 MCP 工具
-
-[快速上手](https://github.com/Jedi-ming/vibegit#60-second-quickstart) · [Docker 部署](https://github.com/Jedi-ming/vibegit#run-with-docker-compose) · [MCP 接入](https://github.com/Jedi-ming/vibegit#mcp-for-coding-agents) · [最新 Release](https://github.com/Jedi-ming/vibegit/releases/latest) · [Good First Issues](https://github.com/Jedi-ming/vibegit/contribute)
-
-</div>
-
-**为什么做这个方向**：AI 编程经常发生在「还没 commit」的时刻——VibeGit 在不改变原生 `git clone/push` 体验的前提下，把脏工作区快照、安全回滚、提示词哈希溯源和多智能体隔离协作做成自托管基础设施。MIT 开源，欢迎体验、提 Issue 或一起贡献。
+**Try a local checkpoint and rewind** in a temporary Git repository. Requires Node.js 24+ and Git 2.28+.
 
 ```bash
-git clone https://github.com/Jedi-ming/vibegit.git && cd vibegit
-npm start   # Node.js >= 24，零 npm 运行依赖；打开 http://127.0.0.1:3000
-# 或使用 Docker：docker compose up -d --build
+git clone --depth 1 https://github.com/Jedi-ming/vibegit.git
+cd vibegit
+npm run demo
 ```
 
+[中文指南](https://github.com/Jedi-ming/vibegit#中文指南) · [Restore one file](https://github.com/Jedi-ming/vibegit#local-checkpoints) · [Self-host with Docker](https://github.com/Jedi-ming/vibegit#run-with-docker-compose) · [Connect MCP](https://github.com/Jedi-ming/vibegit#mcp-for-coding-agents)
+
+## [WeCom Bot](https://github.com/Jedi-ming/wecom-bot) · 机器人写了回复，客户收到了吗？
+
+在企微里查订单、查日志，在管理台追查未送达的回复。离线演示里有一条修改收货地址的咨询，点「定位失败消息」就能看到客户原话、机器人回复和失败原因。
+
+A self-hosted WeCom assistant built with Java and Spring Boot. Try the dashboard with sample conversations, or connect DeepSeek and read-only MySQL tools.
+
+[离线体验](https://github.com/Jedi-ming/wecom-bot#离线体验) · [Preview the conversation](https://github.com/Jedi-ming/wecom-bot/blob/main/docs/screenshots/failed-reply.png) · [English guide](https://github.com/Jedi-ming/wecom-bot#english)
+
 ---
+
+[讨论 AI 编程工作流](https://github.com/Jedi-ming/vibegit/discussions) · [报告企微助手问题](https://github.com/Jedi-ming/wecom-bot/issues) · [whmgoing@qq.com](mailto:whmgoing@qq.com)
