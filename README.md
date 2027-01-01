@@ -1,8 +1,8 @@
 # 你好，我是 Jedi-ming
 
-我做 AI 编程和企业微信客服工具。两个项目都可以用本地样例试跑，无需模型密钥。
+我做 AI 编程、企微客服和开发者工具。可以先试试 VibeGit 的本地恢复演示，或直接打开下面的三个网页工具。
 
-I build open-source tools for AI-assisted coding and customer support. Both projects have local demos you can try without an API key.
+I build open-source tools for AI coding, customer support and day-to-day development. All five demos work without API keys.
 
 ## [VibeGit](https://github.com/Jedi-ming/vibegit) · AI 改坏了还没提交的代码，怎么找回？
 
@@ -19,6 +19,16 @@ npm run demo
 ```
 
 [中文指南](https://github.com/Jedi-ming/vibegit#中文指南) · [Restore one file](https://github.com/Jedi-ming/vibegit#local-checkpoints) · [Self-host with Docker](https://github.com/Jedi-ming/vibegit#run-with-docker-compose) · [Connect MCP](https://github.com/Jedi-ming/vibegit#mcp-for-coding-agents)
+
+## 浏览器小工具 · Open and try
+
+这三个工具都在浏览器里处理输入。下载仓库后直接打开 `index.html` 也能离线使用。
+
+| 在线体验 · Live demo | 用途 · What it does | 源码 |
+| --- | --- | --- |
+| [TermFlare](https://jedi-ming.github.io/termflare/) | 把终端文本做成 README 动图 · Animate a terminal transcript as SVG | [GitHub](https://github.com/Jedi-ming/termflare) |
+| [HarBeacon](https://jedi-ming.github.io/harbeacon/) | 从 HAR 找慢请求，导出不含网址的耗时报告 · Inspect a request waterfall locally | [GitHub](https://github.com/Jedi-ming/harbeacon) |
+| [CronHuddle](https://jedi-ming.github.io/cronhuddle/) | 检查定时任务重叠，找出空闲时段 · Plan cron jobs on a UTC timeline | [GitHub](https://github.com/Jedi-ming/cronhuddle) |
 
 ## [WeCom Bot](https://github.com/Jedi-ming/wecom-bot) · 机器人写了回复，客户收到了吗？
 
