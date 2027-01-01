@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>CronHuddle · HarBeacon · TermFlare | Jedi-ming</title>
+  <meta name="description" content="看 27 秒演示，试试定时任务错峰、HAR 耗时分析和终端动图导出。Three open-source browser tools. No account or install required.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="三个开发工具，打开就能试 · Jedi-ming">
+  <meta property="og:description" content="27 秒看懂三个开源工具。Preview cron changes, inspect HAR timings and make a terminal clip in your browser.">
+  <meta property="og:url" content="https://jedi-ming.github.io/Jedi-ming/">
+  <meta property="og:image" content="https://jedi-ming.github.io/Jedi-ming/preview.png">
+  <meta property="og:image:alt" content="CronHuddle, HarBeacon and TermFlare with links to each demo and source.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://jedi-ming.github.io/Jedi-ming/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20width%3D%2234%22%20height%3D%2234%22%20viewBox%3D%220%200%2034%2034%22%20fill%3D%22none%22%3E%3Crect%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%2210%22%20fill%3D%22%235038bc%22/%3E%3Cpath%20d%3D%22M8%209h11M13%2017h13M8%2025h8%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%229%22%20r%3D%222%22%20fill%3D%22%23f7ae83%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="tools.css">
+</head>
+<body>
+  <header>
+    <a href="https://github.com/Jedi-ming"><span aria-hidden="true"></span>Jedi-ming</a>
+    <a href="tools.mp4" download="Jedi-ming-Tools.mp4">下载短片 <span lang="en">MP4 ↓</span></a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>三个开发工具，<em>打开就能试</em></h1>
+      <p lang="en">Three open-source browser tools. No sign-up, no install.</p>
+    </div>
+    <figure>
+      <video controls playsinline preload="none" width="1080" height="1350" poster="poster.png" src="tools.mp4" aria-label="三个工具的双语演示，27 秒，内置示例数据">请<a href="tools.mp4">下载短片</a>。</video>
+      <figcaption>27 秒 · 中英字幕 <span lang="en">Demo with sample data</span></figcaption>
+    </figure>
+    <section aria-label="在线工具与源码">
+      <article id="cronhuddle">
+        <h2><a href="https://jedi-ming.github.io/cronhuddle/"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="#5038bc"/><path d="M8 9h11M13 17h13M8 25h8" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="25" cy="9" r="2" fill="#f7ae83"/></svg>CronHuddle ↗</a><a href="https://github.com/Jedi-ming/cronhuddle" aria-label="CronHuddle on GitHub">GitHub</a></h2>
+        <p>定时任务撞车？点 <b>Find a shift</b>。示例把报表推迟 19 分钟，当天重叠就从 125 分钟降到 97 分钟。</p>
+        <p lang="en">Preview a cron change that cuts the sample peak from 3 to 2 in one UTC day.</p>
+      </article>
+      <article id="harbeacon">
+        <h2><a href="https://jedi-ming.github.io/harbeacon/"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#62e9cd" stroke-width="3" stroke-linecap="round"><path d="M3 7h12M9 14h17M14 21h17M6 28h13"/></svg>HarBeacon ↗</a><a href="https://github.com/Jedi-ming/harbeacon" aria-label="HarBeacon on GitHub">GitHub</a></h2>
+        <p>返回 503 的请求只用了 75 毫秒。点 <b>Inspect longest</b>，找出哪条请求光等待就花了 766 毫秒。</p>
+        <p lang="en">Inspect a HAR locally. Copy a Markdown timing report without URLs, headers or bodies.</p>
+      </article>
+      <article id="termflare">
+        <h2><a href="https://jedi-ming.github.io/termflare/"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#f35529"/><path d="M9 11l7 7-7 7m10-1h8" stroke="white" stroke-width="3.5" fill="none"/></svg>TermFlare ↗</a><a href="https://github.com/Jedi-ming/termflare" aria-label="TermFlare on GitHub">GitHub</a></h2>
+        <p>把终端输出做成 README 动图。播放时点 <b>PNG 2×</b> 也能导出完整截图，分享前记得去掉敏感内容。</p>
+        <p lang="en">Paste terminal text and export a looping SVG or a 2× PNG. Commands never run.</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <span>更多演示 · More demos</span>
+    <a href="https://jedi-ming.github.io/vibegit/">VibeGit ↗</a>
+    <a href="https://jedi-ming.github.io/wecom-bot/">WeCom Bot ↗</a>
+  </footer>
+</body>
+</html>
